@@ -27,7 +27,7 @@ Then,
 
 $$
 \begin{aligned}
-    \text{vec}(\mathbf B) \mid \vec(\mathbf Y) &\sim
+    \text{vec}(\mathbf B) \mid \text{vec}(\mathbf Y) &\sim
         \text{MvNormal}(\mathbf m^\star, \mathbf S^\star), \text{ where} \\
     \mathbf S^\star &=
       \left(
