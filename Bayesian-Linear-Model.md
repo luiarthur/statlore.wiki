@@ -1,5 +1,3 @@
-# Bayesian Linear Model
-
 Consider the following model,
 
 $$
