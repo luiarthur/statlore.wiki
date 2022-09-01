@@ -1,7 +1,7 @@
 ## Interesting Distributions
 
 - Weibull
-    - proportional hazard property
+    - proportional hazards property
     - accelerated failure time property
     - hazard can be increasing, decreasing, or flat
 - LogLogistic
@@ -13,4 +13,6 @@
 ## Regression Models
 
 - Proportional hazards model
+    - $h(t) = c \cdot h_0(t)$
 - Accelerated failure time model
+    - $S(t) = S_0(t / \phi)$
